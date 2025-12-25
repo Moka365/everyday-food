@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隨機點餐</title>
+
+<style>
+body {
+    background-color: #F2F2F2;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #333;
+    font-size: 28px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+#result {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    background-color: #008CBA;
+    border: none;
+    color: #fff;
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #005F6B;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🍱 今天吃什麼？</h1>
+
+<div id="result">按下按鈕開始</div>
+
+<button onclick="randomOrder()">隨機點餐</button>
+
+<script>
+const foods = [
+    "燒臘",
+    "滿堂虱目魚",
+    "688",
+    "夏威夷飯",
+    "金牛牛肉麵",
+    "八方雲集",
+    "豆花店",
+    "潮味決",
+    "曾記滷味",
+    "老溫牛肉麵",
+    "黑牛牛排",
+    "麥當勞",
+    "三商巧福",
+    "肯德雞",
+    "福盛庭",
+    "羽田雞肉飯",
+    "老先覺",
+    "永和豆漿",
+    "福隆便當",
+    "福美阿姨",
+    "刷嘴",
+    "刷了吧",
+    "好吃水餃"
+];
+
+function randomOrder() {
+    const index = Math.floor(Math.random() * foods.length);
+    document.getElementById("result").innerText = foods[index];
+}
+</script>
+
+</body>
+</html>
